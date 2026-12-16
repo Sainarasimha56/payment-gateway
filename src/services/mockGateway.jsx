@@ -2,6 +2,7 @@ const PROCESSING_DELAY_MS = 2000;
 const TIMEOUT_DELAY_MS = 8000;
 const REPEAT_DELAY_MS = 600;
 
+// ----------------------------------------------------------------------------------
 const FAILURE_REASONS = [
   'Insufficient funds',
   'Card declined by the issuing bank',
